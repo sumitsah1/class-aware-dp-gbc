@@ -1,6 +1,6 @@
 # class-aware-dp-gbc
 
-Code and experimental results for **"Class-Aware Granular-Ball Partitions for Pure ε-Differentially Private Release of Labeled Numerical Data."**
+Code and experimental results for **"DP-GBC: Pure ε-Differentially Private Release of Labeled Numerical Data with Class-Aware Box Granules."**
 
 ## Running the Code
 
