@@ -1,0 +1,8 @@
+Dataset,sparse_bin_rate
+Banknote,0.265
+BreastCancer,0.4425
+Ionosphere,0.3181818181818182
+MAGIC04,0.37
+PimaDiabetes,0.3625
+Sonar,0.23583333333333337
+Wine,0.3292307692307693
